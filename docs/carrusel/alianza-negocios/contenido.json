@@ -1,0 +1,118 @@
+{
+  "titulo": "No todo crecimiento necesita más marketing",
+  "meta": {
+    "url": "soygermangonzalez.com",
+    "urlFinal": "soygermangonzalez.com",
+    "autor": "Germán González",
+    "usuario": "@germangleza"
+  },
+  "laminas": [
+    {
+      "layout": "foto",
+      "fondo": "foto-1.jpg",
+      "fondoPosicion": "center 60%",
+      "tamanoTitulo": 78,
+      "titulo": "No todo crecimiento\nnecesita *más marketing*",
+      "texto": "Algunos necesitan una alianza",
+      "tamanoTexto": 52
+    },
+    {
+      "layout": "contenido",
+      "pill": "El problema",
+      "titulo": "Pagas por clientes que *otro ya atiende*",
+      "tamanoTitulo": 100,
+      "items": [
+        {
+          "icono": "📣",
+          "texto": "Tú pagas **anuncios** para atraerlos"
+        },
+        {
+          "icono": "🤝",
+          "texto": "Otro negocio ya habla con ellos **cada semana**"
+        }
+      ],
+      "grande": true,
+      "centrar": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Cómo encontrarla",
+      "titulo": "Tres preguntas,\n*en orden*",
+      "tamanoTitulo": 104,
+      "pasos": [
+        "¿Qué compra tu cliente **justo antes** de llegar contigo?",
+        "¿Qué compra **justo después**?",
+        "¿Quién se lo vende y **no compite** contigo?"
+      ],
+      "grande": true,
+      "vertical": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Ejemplos",
+      "titulo": "Parejas que *sí tienen sentido*",
+      "tamanoTitulo": 92,
+      "items": [
+        {
+          "icono": "🏨",
+          "texto": "Hotel **+** organizador de bodas"
+        },
+        {
+          "icono": "🚗",
+          "texto": "Agencia de autos **+** aseguradora"
+        },
+        {
+          "icono": "🏋️",
+          "texto": "Gimnasio **+** nutrióloga"
+        },
+        {
+          "icono": "👓",
+          "texto": "Óptica **+** oftalmólogo"
+        }
+      ],
+      "grande": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Qué la hace funcionar",
+      "titulo": "Una alianza *que sí vende*",
+      "tamanoTitulo": 96,
+      "items": [
+        {
+          "icono": "🎁",
+          "texto": "Algo que **gana cada lado**"
+        },
+        {
+          "icono": "📊",
+          "texto": "Una forma de medir **quién mandó a quién**"
+        },
+        {
+          "icono": "🙋",
+          "texto": "Un **responsable** de cada lado"
+        }
+      ],
+      "grande": true,
+      "cierre": "Sin medición, una alianza es\n**solo una buena plática.**",
+      "tamanoCierre": 52
+    },
+    {
+      "layout": "foto",
+      "fondo": "foto-2.jpg",
+      "fondoPosicion": "center 60%",
+      "tamanoTitulo": 70,
+      "titulo": "¿Qué negocio ya atiende\n*a tus clientes* y _nunca_\n_le has hablado?_"
+    },
+    {
+      "layout": "contenido",
+      "pill": "Compártelo",
+      "titulo": "Mándaselo\na *tu socio*",
+      "tamanoTitulo": 132,
+      "texto": "Y hagan una lista de **tres nombres** esta semana.",
+      "tamanoTexto": 52,
+      "vertical": true,
+      "firma": {
+        "alto": 90
+      }
+    }
+  ]
+}
