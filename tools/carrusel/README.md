@@ -32,7 +32,9 @@ Requisito local (una sola vez): `npm i -D playwright && npx playwright install c
 
 Desde octubre 2026 la **portada** y la **penúltima** lámina usan foto de Germán a sangre (layout `foto`):
 - Título Poppins Black arriba: blanco, `_azul_` y `*lima*` para resaltar.
-- Abajo, un subtítulo blanco (`texto`) o etiquetas redondeadas azul y lima (`etiquetas`).
+- **Estándar desde diciembre 2026:** subtítulo pegado al título como remate (`"subtituloArriba": true`), con barra lima y la palabra clave en `_celeste_`. Ejemplo: `docs/carrusel/alianza-negocios/` (lámina 1).
+- Si la foto no tiene espacio arriba: etiqueta `marino` abajo (`"etiquetas": [{ "texto": "…", "color": "marino" }]`).
+- Los pasos numerados (`pasos`) van en círculos celestes.
 - Pie: `@germangleza` a la izquierda y `Desliza ->` a la derecha. El usuario sale de `meta.usuario`.
 
 Por carrusel llegan 1 o 2 fotos: **foto 1 → portada**, **foto 2 → penúltima** (si solo hay una, se usa en ambas con otro encuadre). Ejemplo: `docs/carrusel/_plantilla-foto/`.

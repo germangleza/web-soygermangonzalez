@@ -119,9 +119,9 @@ Por cada carrusel, el cliente pasa **1 o 2 fotos**:
 Estilo de las láminas con foto:
 - **Foto:** a sangre, ocupa toda la lámina. Lleva un degradado suave arriba y abajo para que se lea el texto.
 - **Título:** arriba, tipografía display muy pesada (Poppins Black o equivalente), blanco con sombra suave. Resalta 1–2 palabras con los colores de acento. Si la foto es clara, el título va en el color oscuro de la marca.
-- **Abajo, una de dos opciones:**
-  - Un subtítulo en blanco, en peso regular.
-  - Dos **etiquetas** redondeadas: una con el contexto (color 2) y una con la pregunta (color 1).
+- **Subtítulo como remate, pegado al título** (estándar): barra de color 1 a la izquierda, texto blanco en peso medio y la palabra clave en color 2. Título y subtítulo se leen como una sola idea y la foto queda libre abajo.
+- **Si la foto no tiene espacio arriba:** el subtítulo va abajo en una etiqueta oscura y casi sólida con borde de color 1, para que se lea sobre fotos cargadas.
+- Evita el subtítulo suelto en blanco delgado sobre la foto: se pierde con el detalle de la imagen.
 - **Pie:** `@usuario` a la izquierda y `Desliza ->` a la derecha. No lleva logo, pill ni puntos.
 
 El resto de las láminas usa el diseño de marca (sección 6).
@@ -135,7 +135,7 @@ El resto de las láminas usa el diseño de marca (sección 6).
 | Formato | Tamaño | 1080 × 1350 px (4:5) |
 | Fondo | Color base y alterno | Azul marino `#07192B` / `#0A2035`, con anillos sutiles |
 | Acento 1 | Palabras clave, CTA, números | Verde lima `#C5EE66` |
-| Acento 2 | Etiquetas y resaltes secundarios | Celeste `#83C5FF` (láminas) · azul `#5B9CF0` (fotos) |
+| Acento 2 | Lo que acompaña a lo principal: pasos numerados, palabra clave del subtítulo de portada, primera parte de los cierres, etiquetas y segundos resaltes | Celeste `#83C5FF` (láminas y subtítulo de portada) · azul `#5B9CF0` (resaltes del título en fotos) |
 | Texto | Principal y secundario | Blanco `#FFFFFF` · gris azulado `#C3D4E2` |
 | Alerta | Errores, «No vendas» | Coral `#FF907E` |
 | Tipografía títulos | Display | Inter ExtraBold (láminas) · Poppins Black (fotos) |
