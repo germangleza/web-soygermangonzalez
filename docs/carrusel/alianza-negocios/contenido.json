@@ -13,8 +13,9 @@
       "fondoPosicion": "center top",
       "tamanoTitulo": 78,
       "titulo": "No todo crecimiento\nnecesita *más marketing*",
-      "texto": "Algunos necesitan una alianza",
-      "tamanoTexto": 52
+      "texto": "Algunos necesitan\n_una alianza._",
+      "tamanoTexto": 48,
+      "subtituloArriba": true
     },
     {
       "layout": "contenido",
