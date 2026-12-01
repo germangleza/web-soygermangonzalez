@@ -110,13 +110,17 @@ function slide(s, i, total, meta, fondoUrl) {
  */
 function slideFoto(s, n, last, meta, fondoUrl) {
   if (!fondoUrl) throw new Error(`Lámina ${n}: el layout "foto" necesita "fondo" (la foto)`);
-  const etiquetas = (s.etiquetas ?? []).map((e) => `<span class="fx-tag fx-tag--${e.color === 'lima' ? 'lima' : 'azul'}">${md(e.texto)}</span>`).join('');
+  const colorTag = (c) => (['lima', 'marino'].includes(c) ? c : 'azul');
+  const etiquetas = (s.etiquetas ?? []).map((e) => `<span class="fx-tag fx-tag--${colorTag(e.color)}">${md(e.texto)}</span>`).join('');
   const sub = s.texto ? `<p class="fx-sub"${s.tamanoTexto ? ` style="font-size:${s.tamanoTexto}px"` : ''}>${md(s.texto)}</p>` : '';
   const eyebrow = s.eyebrow ? `<span class="fx-eyebrow">${md(s.eyebrow)}</span>` : '';
   const titulo = `<h1 class="fx-title${s.tituloAbajo ? ' fx-title--abajo' : ''}" style="font-size:${s.tamanoTitulo ?? 112}px">${eyebrow}${md(s.titulo ?? '')}</h1>`;
   // tituloAbajo: título y subtítulo juntos abajo (cuando arriba hay algo de la foto que debe verse).
+  // subtituloArriba: el subtítulo va pegado al título, como remate con barra lima.
   const contenido = s.tituloAbajo
     ? `<div class="fx-bottom fx-bottom--stack">${titulo}${sub}</div>`
+    : s.subtituloArriba
+    ? `<div class="fx-top">${titulo}${sub ? sub.replace('class="fx-sub"', 'class="fx-sub fx-sub--remate"') : ''}</div>${etiquetas ? `<div class="fx-bottom"><div class="fx-tags">${etiquetas}</div></div>` : ''}`
     : `${titulo}${sub || etiquetas ? `<div class="fx-bottom">${sub}${etiquetas ? `<div class="fx-tags">${etiquetas}</div>` : ''}</div>` : ''}`;
   const recorte = s._recorte ? `<img class="fx-recorte" src="${escAttr(s._recorte)}" alt="" style="width:${s.recorte.ancho ?? 560}px;right:${s.recorte.derecha ?? -40}px">` : '';
   const logo = s._logo ? `<img class="fx-logo" src="${escAttr(s._logo)}" alt="" style="width:${s.logo.ancho ?? 420}px;left:${s.logo.x ?? 540}px;top:${s.logo.y ?? 900}px">` : '';

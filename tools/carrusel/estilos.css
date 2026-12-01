@@ -220,6 +220,13 @@ html.canva-bg .dato__cifra, html.canva-text .dato__cifra { font-family: var(--ca
 .fx-tag { display: inline-block; text-align: center; font-weight: 400; font-size: 62px; line-height: 1.22; letter-spacing: -0.045em; color: var(--navy); padding: 10px 30px; border-radius: 26px; -webkit-box-decoration-break: clone; box-decoration-break: clone; max-width: 960px; }
 .fx-tag--azul { background: var(--fx-azul); }
 .fx-tag--lima { background: var(--lime); }
+/* Etiqueta marino: fondo oscuro translúcido sobre fotos con mucho detalle; *lima* resalta. */
+.fx-tag--marino { background: rgba(7,25,43,.88); color: #fff; font-size: 50px; white-space: nowrap; border: 2px solid rgba(197,238,102,.55); font-weight: 500; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+.fx-tag--marino .lime { font-weight: 800; }
+/* subtituloArriba: título + remate juntos arriba. */
+.fx-top { position: absolute; top: 96px; left: 62px; right: 56px; display: flex; flex-direction: column; gap: 28px; }
+.fx-top .fx-title { position: static; }
+.fx-sub--remate { font-weight: 500; letter-spacing: -0.03em; padding-left: 26px; border-left: 8px solid var(--lime); line-height: 1.15; }
 .fx-foot { position: absolute; left: 30px; right: 40px; bottom: 44px; display: flex; justify-content: space-between; align-items: center; font-weight: 400; font-size: 44px; letter-spacing: -0.03em; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.5); }
 /* Canva: mismo reparto fondo/texto; Canva tiene Poppins */
 html.canva-bg .slide--foto *, html.canva-text .slide--foto * { font-family: 'Poppins', sans-serif !important; text-shadow: none !important; }
