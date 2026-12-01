@@ -97,8 +97,8 @@
     },
     {
       "layout": "foto",
-      "fondo": "foto-2.jpg",
-      "fondoPosicion": "center 60%",
+      "fondo": "foto-aplicalo.png",
+      "fondoPosicion": "center top",
       "tamanoTitulo": 70,
       "titulo": "¿Qué negocio ya atiende\n*a tus clientes* y _nunca_\n_le has hablado?_"
     },
