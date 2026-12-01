@@ -9,8 +9,8 @@
   "laminas": [
     {
       "layout": "foto",
-      "fondo": "foto-1.jpg",
-      "fondoPosicion": "center 60%",
+      "fondo": "foto-portada.png",
+      "fondoPosicion": "center top",
       "tamanoTitulo": 78,
       "titulo": "No todo crecimiento\nnecesita *más marketing*",
       "texto": "Algunos necesitan una alianza",
