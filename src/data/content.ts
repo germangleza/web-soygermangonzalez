@@ -19,7 +19,7 @@ export const METHOD = [
 export const HOME_TEAM = [
   { name: 'Germán González', area: 'Estrategia y crecimiento comercial', items: ['Diagnóstico y prioridades', 'Sistemas comerciales: ventas, seguimiento y pricing', 'Nuevas líneas, canales y alianzas'] },
   { name: 'Maguey Studio', url: 'https://www.magueystudio.mx', area: 'Marketing y growth', items: ['Posicionamiento y contenido', 'Campañas y adquisición de clientes', 'Sitios web que convierten'] },
-  { name: 'Life Agents AI', url: 'https://lifeagent.mx', area: 'IA y automatización', items: ['Agentes de IA en WhatsApp', 'Integración con CRM', 'Automatización de procesos'] },
+  { name: 'Life Agent AI', url: 'https://lifeagent.mx', area: 'IA y automatización', items: ['Agentes de IA en WhatsApp', 'Integración con CRM', 'Automatización de procesos'] },
 ];
 
 /** BL04 — Colecciones de recursos. */
@@ -50,9 +50,10 @@ export const TALK_FORMATS = ['Conferencia', 'Workshop práctico', 'Sesión ejecu
 /** Home — Punto de partida: los problemas típicos de un negocio en marcha (situaciones, no clientes). */
 export const HOME_START = {
   kicker: '¿Te suena?',
-  title: 'Tu negocio ya vende, pero sientes que podría vender más.',
+  title: 'Tu negocio ya vende, pero sientes que podría crecer más.',
   signals: [
     'Los clientes llegan por recomendación, no por un sistema.',
+    'Sin estrategia ni ejecución clara en redes sociales.',
     'Inviertes en anuncios o redes y no sabes qué está funcionando.',
     'Te escriben por WhatsApp y las consultas se pierden entre respuesta, seguimiento y cotización.',
     'Tu sitio web no te trae contactos.',
