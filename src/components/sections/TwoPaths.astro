@@ -1,5 +1,5 @@
 ---
-/** H02 — Punto de partida: los problemas de un negocio en marcha. Quien empieza desde cero va a Builder Lab. */
+/** H02 — Punto de partida: los problemas de un negocio en marcha. */
 import { HOME_START as p } from '../../data/content';
 ---
 <section class="section" aria-labelledby="puertas-title">
@@ -15,7 +15,6 @@ import { HOME_START as p } from '../../data/content';
         <a class="link-arrow" href={p.cta.href}>{p.cta.label} <span aria-hidden="true">↗︎</span></a>
       </div>
     </article>
-    <p class="paths-lab">¿Estás empezando desde cero o tienes una idea por validar? <a href="/builder-lab#lanzar">En Builder Lab te ayudo a construirla <span aria-hidden="true">↗︎</span></a></p>
   </div>
 </section>
 <style>
@@ -25,7 +24,5 @@ import { HOME_START as p } from '../../data/content';
   .start__signals { list-style: none; padding: 0; margin: 0 0 1.75rem; display: grid; gap: .6rem; }
   .start__signals li { position: relative; padding-left: 1.6rem; color: var(--muted); }
   .start__signals li::before { content: '✓'; position: absolute; left: 0; color: var(--sky); font-weight: 700; }
-  .paths-lab { margin: 1.75rem 0 0; color: var(--muted); max-width: 44rem; }
-  .paths-lab a { color: var(--accent-text); font-weight: 700; }
   @media (max-width: 1023px) { .start { grid-template-columns: minmax(0, 1fr); } }
 </style>

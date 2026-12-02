@@ -10,7 +10,7 @@ import build from '../assets/method/build.png';
 /** H04 — Mi método: método + modelo de trabajo en un solo flujo (sesión → plan → sprint → mensual). */
 export const METHOD = [
   { num: '01', key: 'DETECTAR', tag: 'Sesión de oportunidades', text: 'Sin costo. Entiendo tu negocio y dónde estás atorado.', image: detect, alt: 'Lupa sobre una roca: detectar la oportunidad' },
-  { num: '02', key: 'DISEÑAR', tag: 'Plan y propuesta', text: 'Priorizamos acciones y definimos el sprint.', image: design, alt: 'Plano arquitectónico de una casa: diseñar el plan' },
+  { num: '02', key: 'DISEÑAR', tag: 'Plan y propuesta', text: 'Definimos estrategia y priorizamos acciones.', image: design, alt: 'Plano arquitectónico de una casa: diseñar el plan' },
   { num: '03', key: 'CONSTRUIR', tag: 'Sprint de 2 a 4 semanas', text: 'Construimos, medimos y ajustamos.', image: activate, alt: 'Bloques de distintos materiales ensamblándose: construir' },
   { num: '04', key: 'CRECER', tag: 'Cada mes', text: 'Definimos prioridades, ejecutamos y medimos.', image: build, alt: 'Casa terminada e iluminada: crecer' },
 ];
