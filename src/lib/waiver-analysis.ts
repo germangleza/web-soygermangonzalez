@@ -32,7 +32,7 @@ export function seasonMoves(reports: WaiverReport[], snapshots: AverageSnapshot[
       // Sin baja comparable, la progresión se mide con el promedio del jugador agregado.
       const change = gainNow !== null && row.gain !== null
         ? pointsDifference(gainNow, row.gain)
-        : addedNow !== null ? pointsDifference(addedNow, row.addedAverage) : null;
+        : addedNow !== null && row.addedAverage !== null ? pointsDifference(addedNow, row.addedAverage) : null;
       const verdict: Verdict = change === null ? 'pending'
         : change >= progressionThreshold ? 'up'
         : change <= -progressionThreshold ? 'down' : 'steady';
@@ -151,7 +151,7 @@ export function priceTiers(reports: WaiverReport[], season: number) {
   return bounds.slice(0, -1).map((low, index) => {
     const high = bounds[index + 1];
     const label = low === -Infinity ? 'Menos de ' + high : high === Infinity ? low + ' o más' : low + ' a ' + (high - 0.1).toFixed(1);
-    const bids = moves.filter((move) => move.addedAverage >= low && move.addedAverage < high)
+    const bids = moves.filter((move) => move.addedAverage !== null && move.addedAverage >= low && move.addedAverage < high)
       .map((move) => move.bid).sort((a, b) => a - b);
     const middle = Math.floor(bids.length / 2);
     return {

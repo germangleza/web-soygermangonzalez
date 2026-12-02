@@ -158,7 +158,7 @@ const tiers = reports && tierSeason ? priceTiers(reports, tierSeason) : null;
           <label>Movimientos (pega las filas desde Excel o Sheets)
             <textarea name="rows" rows="8" maxlength="80000" required placeholder={reportColumns} aria-describedby="report-columns">{kind === 'report' ? rows : ''}</textarea>
           </label>
-          <p id="report-columns">Orden de columnas: jugador agregado, promedio agregado, puja FAAB, jugador soltado, promedio soltado. Puedes dejar vacías las columnas del soltado si no hubo baja. Opcionales: sexta columna, manager (activa el ranking por manager); séptima, la segunda puja más alta si la conoces (calcula cuánto se pagó de más).</p>
+          <p id="report-columns">Orden de columnas: jugador agregado, promedio agregado (puede ir vacío), puja FAAB, jugador soltado, promedio soltado. Puedes dejar vacías las columnas del soltado si no hubo baja. Opcionales: sexta columna, manager (activa el ranking por manager); séptima, la segunda puja más alta si la conoces (calcula cuánto se pagó de más).</p>
           <button type="submit">Actualizar reporte público</button>
         </form>
       </section>

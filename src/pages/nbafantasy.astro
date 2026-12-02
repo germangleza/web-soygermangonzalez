@@ -46,7 +46,7 @@ const windowDates = (start: string, end: string) =>
 const tracked = moves.filter((move) => move.verdict !== 'pending');
 // Mejor valor primero: menos FAAB por punto fantasy; en empate, el jugador que más produce.
 const byValue = [...moves].sort((a, b) =>
-  (a.grossCost ?? Infinity) - (b.grossCost ?? Infinity) || b.addedAverage - a.addedAverage);
+  (a.grossCost ?? Infinity) - (b.grossCost ?? Infinity) || (b.addedAverage ?? 0) - (a.addedAverage ?? 0));
 const bargains = moves
   .filter((move) => move.bid <= 2 && (move.bestGain ?? 0) > 0)
   .sort((a, b) => (b.bestGain ?? 0) - (a.bestGain ?? 0)).slice(0, 5);
@@ -124,7 +124,7 @@ const tabHref = (target: View) => {
                     {metrics.rows.map((row) => (
                       <tr>
                         <th scope="row">{row.added}</th>{weekHasManagers && <td>{row.manager ?? '—'}</td>}
-                        <td>{points.format(row.addedAverage)}</td>
+                        <td>{num(row.addedAverage)}</td>
                         <td>{faabLabel(row.bid)}</td>
                         {weekHasSecondBids && <><td>{faabLabel(row.secondBid ?? null)}</td><td>{row.secondBid == null ? '—' : faabLabel(Math.max(row.bid - row.secondBid - 1, 0))}</td></>}
                         <td>{faabLabel(row.grossCost)}</td>
@@ -217,7 +217,7 @@ const tabHref = (target: View) => {
                   <tr>
                     <td class="rank">{index + 1}</td>
                     <th scope="row">{move.added}</th>
-                    <td data-value={move.addedAverage}>{points.format(move.addedAverage)}</td>
+                    <td data-value={sortValue(move.addedAverage)}>{num(move.addedAverage)}</td>
                     <td data-value={sortValue(move.grossCost)}><strong>{faabLabel(move.grossCost)}</strong></td>
                     <td data-value={move.bid}>{faabLabel(move.bid)}</td>
                     <td data-value={sortValue(move.bestGain)}>{signed(move.bestGain)}</td>
@@ -336,7 +336,7 @@ const tabHref = (target: View) => {
                         <td data-value={move.week}>{move.week}</td><th scope="row">{move.added}</th>
                         {hasManagers && <td>{move.manager ?? '—'}</td>}
                         <td data-value={move.bid}>{faabLabel(move.bid)}</td>
-                        <td data-value={move.addedAverage}>{num(move.addedAverage)}</td>
+                        <td data-value={sortValue(move.addedAverage)}>{num(move.addedAverage)}</td>
                         <td data-value={sortValue(move.addedNow)}>{num(move.addedNow)} <small>(sem. {move.snapshotWeek})</small></td>
                         <td>{move.dropped ?? '—'}</td><td data-value={sortValue(move.droppedNow)}>{num(move.droppedNow)}</td>
                         <td data-value={sortValue(move.gain)}>{signed(move.gain)}</td>

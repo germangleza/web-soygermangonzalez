@@ -96,3 +96,14 @@ describe('NBA schedule', () => {
     ]);
   });
 });
+
+describe('weeks uploaded with bids only', () => {
+  it('accepts an empty average and still counts the move and its FAAB in the season ranking', () => {
+    const week = parseReport(2026, 6, 'N. Jokić\t\t69\tC. Bassey\t\tManuel\nJ. Randle\t\t3\tS. Aldama\t\tRicardo');
+    expect(week.moves[0]).toMatchObject({ addedAverage: null, bid: 69, manager: 'Manuel' });
+    const moves = seasonMoves([week], [parseSnapshot(2026, 8, 'N. Jokić\t60')], 2026);
+    expect(moves[0]).toMatchObject({ gain: null, grossCost: null, change: null, verdict: 'pending' });
+    expect(managerRanking(moves).map(({ manager, spent }) => [manager, spent])).toEqual([['Ricardo', 3], ['Manuel', 69]]);
+    expect(priceTiers([week], 2026).every(({ count }) => count === 0)).toBe(true);
+  });
+});
