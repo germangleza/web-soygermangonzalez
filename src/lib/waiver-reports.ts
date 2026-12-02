@@ -12,7 +12,8 @@ export const snapshotColumns = 'Jugador\tPromedio actual';
 
 export interface WaiverMove {
   added: string;
-  addedAverage: number;
+  /** Puede faltar: hay semanas que se suben solo con la puja. */
+  addedAverage: number | null;
   bid: number;
   dropped: string | null;
   droppedAverage: number | null;
@@ -40,7 +41,7 @@ export interface WaiverReport {
 
 export function reportMetrics(moves: WaiverMove[]) {
   const rows = moves.map((move) => {
-    const gain = move.droppedAverage === null ? null : pointsDifference(move.addedAverage, move.droppedAverage);
+    const gain = move.droppedAverage === null || move.addedAverage === null ? null : pointsDifference(move.addedAverage, move.droppedAverage);
     return { ...move, gain, grossCost: costPerPoint(move.bid, move.addedAverage), netCost: costPerPoint(move.bid, gain) };
   });
   const positive = rows.filter((row) => row.gain !== null && row.gain > 0);
@@ -82,7 +83,7 @@ export function parseReport(season: number, week: number, text: string, eliminat
     if (columns.length < 3 || columns.length > 7 || !added || added.length > 100 || dropped.length > 100 || manager.length > 60) {
       throw new Error(label + ' · revisa las columnas y los nombres.');
     }
-    const addedAverage = parseNumber(avg, label + ' · falta el promedio válido del jugador agregado.');
+    const addedAverage = avg ? parseNumber(avg, label + ' · promedio inválido del jugador agregado.') : null;
     const bid = parseNumber(offer.replace(/^\$\s*/, ''), label + ' · puja inválida.');
     if (!Number.isInteger(bid) || bid < 0 || bid > 100) throw new Error(label + ' · el FAAB debe ser un entero entre 0 y 100.');
     if (dropAvg && !dropped) throw new Error(label + ' · escribe el nombre del jugador soltado.');
