@@ -18,7 +18,7 @@ export const METHOD = [
 /** Home — Con quién lo construyes (estrategia + empresas de ejecución). */
 export const HOME_TEAM = [
   { name: 'Germán González', area: 'Estrategia y crecimiento comercial', items: ['Diagnóstico y prioridades', 'Sistemas comerciales: ventas, seguimiento y pricing', 'Nuevas líneas, canales y alianzas'] },
-  { name: 'Maguey Studio', url: 'https://www.magueystudio.mx', area: 'Marketing y growth', items: ['Posicionamiento y contenido', 'Campañas y adquisición de clientes', 'Sitios web que convierten'] },
+  { name: 'Maguey Studio', url: 'https://www.magueystudio.mx', area: 'Marketing y growth', items: ['Posicionamiento y contenido', 'Campañas y adquisición de clientes', 'Sitios web que convierten', 'Que Google y la IA te recomienden'] },
   { name: 'Life Agent AI', url: 'https://lifeagent.mx', area: 'IA y automatización', items: ['Agentes de IA en WhatsApp', 'Integración con CRM', 'Automatización de procesos'] },
 ];
 
@@ -54,9 +54,9 @@ export const HOME_START = {
   signals: [
     'Los clientes llegan por recomendación, no por un sistema.',
     'Sin estrategia ni ejecución clara en redes sociales.',
-    'Inviertes en anuncios o redes y no sabes qué está funcionando.',
+    'Inviertes en anuncios y no sabes qué está funcionando.',
     'Te escriben por WhatsApp y las consultas se pierden entre respuesta, seguimiento y cotización.',
-    'Tu sitio web no te trae contactos.',
+    'Tu sitio web no te trae contactos, o simplemente no tienes.',
     'Tu equipo pierde horas en tareas que podrían automatizarse.',
     'Quieres abrir una nueva línea o canal y no sabes por dónde empezar.',
   ],
