@@ -15,11 +15,11 @@
       "titulo": "La venta más fácil es\nla que le haces a\n*quien ya te compró*",
       "etiquetas": [
         {
-          "texto": "Vender de nuevo",
+          "texto": "Véndele de nuevo",
           "color": "azul"
         },
         {
-          "texto": "Vender algo más",
+          "texto": "Véndele algo más",
           "color": "lima"
         }
       ]
@@ -50,7 +50,7 @@
     },
     {
       "layout": "contenido",
-      "pill": "Vender de nuevo",
+      "pill": "Véndele de nuevo",
       "titulo": "Recuérdale *cuando le toca*",
       "tamanoTitulo": 96,
       "texto": "Muchos clientes no regresan porque **se les olvida**, no porque estén molestos.",
@@ -76,7 +76,7 @@
     },
     {
       "layout": "contenido",
-      "pill": "Vender algo más",
+      "pill": "Véndele algo más",
       "titulo": "Ofrécele *lo que sigue*",
       "tamanoTitulo": 84,
       "texto": "Cada compra abre la puerta a la siguiente. Solo hay que pensar **qué necesita después.**",
