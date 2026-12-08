@@ -1,0 +1,135 @@
+{
+  "titulo": "La venta más fácil es la que le haces a quien ya te compró",
+  "meta": {
+    "url": "soygermangonzalez.com",
+    "urlFinal": "soygermangonzalez.com/builder-lab",
+    "autor": "Germán González",
+    "usuario": "@germangleza"
+  },
+  "laminas": [
+    {
+      "layout": "foto",
+      "fondo": "foto-1.jpg",
+      "fondoPosicion": "center 60%",
+      "tamanoTitulo": 84,
+      "titulo": "La venta más fácil es\nla que le haces a\n*quien ya te compró*",
+      "etiquetas": [
+        {
+          "texto": "Vender de nuevo",
+          "color": "azul"
+        },
+        {
+          "texto": "Vender algo más",
+          "color": "lima"
+        }
+      ]
+    },
+    {
+      "layout": "contenido",
+      "pill": "El problema",
+      "titulo": "Lograste conseguir un cliente. *Y luego lo dejaste ir.*",
+      "tamanoTitulo": 96,
+      "texto": "La mayoría de los negocios pone todo su esfuerzo en conseguir clientes nuevos: **anuncios, promociones, redes.**",
+      "cierre": "_Pero cuando alguien ya compró,_\n**nadie vuelve a escribirle.**",
+      "tamanoCierre": 54,
+      "grande": true,
+      "vertical": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Por qué es más fácil",
+      "eyebrow": "Un cliente nuevo tiene que decidir si confía en ti.",
+      "tamanoEyebrow": 34,
+      "titulo": "Uno que ya te compró, *no.*",
+      "tamanoTitulo": 88,
+      "items": [
+        {
+          "icono": "👋",
+          "texto": "Ya **te conoce**"
+        },
+        {
+          "icono": "🛠️",
+          "texto": "Ya sabe **cómo trabajas**"
+        },
+        {
+          "icono": "💳",
+          "texto": "Ya pasó por lo más difícil: **pagarte la primera vez**"
+        }
+      ],
+      "cierre": "_Venderle de nuevo no es convencerlo._\n**Es recordarle que sigues ahí.**",
+      "tamanoCierre": 40,
+      "grande": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Vender de nuevo",
+      "titulo": "Recuérdale *cuando le toca*",
+      "tamanoTitulo": 96,
+      "texto": "Muchos clientes no regresan porque **se les olvida**, no porque estén molestos.",
+      "items": [
+        {
+          "icono": "👓",
+          "etiqueta": "Óptica",
+          "texto": "«Ya pasó un año de tu **examen de la vista**.»"
+        },
+        {
+          "icono": "💅",
+          "etiqueta": "Spa o estética",
+          "texto": "«Te toca tu **retoque de uñas o tinte**.»"
+        },
+        {
+          "icono": "☕",
+          "etiqueta": "Cafetería",
+          "texto": "«Tu café de siempre, con **10% esta semana**.»"
+        }
+      ],
+      "cierre": "_Un mensaje en el momento correcto_\n**vende más que un anuncio en el momento equivocado.**",
+      "tamanoCierre": 40
+    },
+    {
+      "layout": "contenido",
+      "pill": "Vender algo más",
+      "titulo": "Ofrécele *lo que sigue*",
+      "tamanoTitulo": 84,
+      "texto": "Cada compra abre la puerta a la siguiente. Solo hay que pensar **qué necesita después.**",
+      "items": [
+        {
+          "icono": "👓",
+          "etiqueta": "Óptica",
+          "texto": "Lentes → **lentes de sol graduados**"
+        },
+        {
+          "icono": "🦷",
+          "etiqueta": "Dentista",
+          "texto": "Limpieza → **blanqueamiento**"
+        },
+        {
+          "icono": "🐶",
+          "etiqueta": "Veterinaria",
+          "texto": "Consulta → **plan de vacunas anual o estética**"
+        }
+      ],
+      "cierre": "_No es venderle cualquier cosa._\n**Es ofrecerle lo que le hace sentido por lo que ya compró.**",
+      "tamanoCierre": 36,
+      "grande": true
+    },
+    {
+      "layout": "foto",
+      "fondo": "foto-2.jpg",
+      "fondoPosicion": "center 60%",
+      "tamanoTitulo": 62,
+      "titulo": "¿Cuándo fue la última vez que le escribiste a un cliente *sin que él te buscara primero?*",
+      "texto": "Si no te acuerdas, ahí está\n_tu venta más fácil._",
+      "tamanoTexto": 40,
+      "subtituloArriba": true
+    },
+    {
+      "layout": "cta",
+      "pill": "Gratis",
+      "previo": "Si tu equipo solo persigue clientes nuevos, *tienes una fuga.*",
+      "antes": "Comenta",
+      "palabra": "FUGAS",
+      "despues": "y te paso a detalle esta y *4 fugas más* que tu negocio podría estar teniendo 👇"
+    }
+  ]
+}
