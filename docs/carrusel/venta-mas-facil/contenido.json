@@ -9,8 +9,8 @@
   "laminas": [
     {
       "layout": "foto",
-      "fondo": "foto-1.jpg",
-      "fondoPosicion": "center 60%",
+      "fondo": "foto-1.png",
+      "fondoPosicion": "center top",
       "tamanoTitulo": 84,
       "titulo": "La venta más fácil es\nla que le haces a\n*quien ya te compró*",
       "etiquetas": [
@@ -115,8 +115,8 @@
     },
     {
       "layout": "foto",
-      "fondo": "foto-2.jpg",
-      "fondoPosicion": "center 60%",
+      "fondo": "foto-2.png",
+      "fondoPosicion": "center top",
       "tamanoTitulo": 62,
       "titulo": "¿Cuándo fue la última vez que le escribiste a un cliente *sin que él te buscara primero?*",
       "texto": "Si no te acuerdas, ahí está\n_tu venta más fácil._",
