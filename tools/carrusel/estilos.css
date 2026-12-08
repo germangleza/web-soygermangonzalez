@@ -247,3 +247,8 @@ html.canva-bg .slide--foto *, html.canva-text .slide--foto * { font-family: 'Pop
 .sin-marco .fx-bottom { bottom: 96px; }
 
 html.canva-text .fx-photo { visibility: hidden !important; }
+
+/* espaciado: misma separación (px) entre título, texto y cierre. */
+.body.body--espaciado h2 { margin-bottom: 0; }
+.body.body--espaciado .paras { margin-top: var(--esp); }
+.body.body--espaciado .cierre { margin-top: calc(var(--esp) + 8px); padding-top: 0; }

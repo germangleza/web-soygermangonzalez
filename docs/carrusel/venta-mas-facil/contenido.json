@@ -45,7 +45,8 @@
       "cierre": "_Venderle de nuevo no es convencerlo._\n**Es recordarle que sigues ahí.**",
       "tamanoCierre": 46,
       "grande": true,
-      "vertical": true
+      "vertical": true,
+      "espaciado": 64
     },
     {
       "layout": "contenido",
