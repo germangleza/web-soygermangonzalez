@@ -38,27 +38,14 @@
     {
       "layout": "contenido",
       "pill": "Por qué es más fácil",
-      "eyebrow": "Un cliente nuevo tiene que decidir si confía en ti.",
-      "tamanoEyebrow": 34,
-      "titulo": "Uno que ya te compró, *no.*",
-      "tamanoTitulo": 88,
-      "items": [
-        {
-          "icono": "👋",
-          "texto": "Ya **te conoce**"
-        },
-        {
-          "icono": "🛠️",
-          "texto": "Ya sabe **cómo trabajas**"
-        },
-        {
-          "icono": "💳",
-          "texto": "Ya pasó por lo más difícil: **pagarte la primera vez**"
-        }
-      ],
+      "titulo": "Un cliente nuevo debe decidir si confía en ti. *Uno que ya te compró, no.*",
+      "tamanoTitulo": 84,
+      "texto": "• Ya **te conoce.**\n• Ya sabe **cómo trabajas.**\n• Ya pasó por lo más difícil: **pagarte la primera vez.**",
+      "tamanoTexto": 36,
       "cierre": "_Venderle de nuevo no es convencerlo._\n**Es recordarle que sigues ahí.**",
-      "tamanoCierre": 40,
-      "grande": true
+      "tamanoCierre": 46,
+      "grande": true,
+      "vertical": true
     },
     {
       "layout": "contenido",
