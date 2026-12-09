@@ -127,8 +127,8 @@ Equivalencia con el método público del sitio: **Detectar** = Sesión de oportu
 | **Impacto bajo** | **Mejora menor:** solo si es barata | **Evitar:** se descarta a tiempo |
 
 **Bloque C · Tres reglas que no cambio:**
-1. **El riesgo se decide aparte.** Que algo sea rentable no significa que deba operar solo. Lo que habla con tus clientes o mueve dinero lleva aprobación de una persona.
-2. **Números honestos.** Cada cifra dice si está medida o estimada, y se calcula en el escenario conservador. Horas liberadas no son dinero ahorrado; te lo digo así.
+1. **El riesgo se decide aparte.** Que algo sea rentable no significa que deba operar solo. Hay tareas que llevan aprobación de una persona.
+2. **Números honestos.** Cada cifra dice si está medida o estimada, y se calcula en el escenario conservador.
 3. **A veces la respuesta no es IA.** Si una automatización simple o cambiar el proceso resuelve mejor, eso es lo que te propongo.
 
 **Bloque D · El orden importa:** Hay soluciones que abaratan las siguientes. Por eso el plan va por fases: primero las bases y las victorias rápidas, después lo que necesita más integración.

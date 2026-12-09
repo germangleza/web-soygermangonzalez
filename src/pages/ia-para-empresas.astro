@@ -27,7 +27,7 @@ import {
   <section class="ia-hero dark" aria-labelledby="ia-title">
     <div class="container ia-hero__inner">
       <span class="eyebrow eyebrow--lime">Consultoría e implementación de IA</span>
-      <h1 id="ia-title">Primero entendemos tu negocio. Después construimos la IA que <span class="text-lime">sí vale la pena.</span></h1>
+      <h1 id="ia-title">Primero entendemos tu negocio. Después construimos la IA que <span class="text-sky">sí vale la pena.</span></h1>
       <p class="ia-hero__lead">Diagnóstico de tu operación, oportunidades priorizadas por lo que valen e implementación con un piloto medible. Un responsable de principio a fin.</p>
       <div class="actions">
         <BookCallButton variant="btn--lime" />
@@ -187,7 +187,7 @@ import {
       <SectionHeading id="operacion-title" title="Operación: medir, mejorar y seguir con la siguiente.">
         <p class="lead">Una proyección no vale nada hasta que se prueba. Cada mes comparamos lo que pasó contra cómo estaba antes y contra lo que se proyectó.</p>
       </SectionHeading>
-      <ul class="grid grid-3" role="list">
+      <ul class="grid grid-3 operation" role="list">
         {IA_OPERATION.map((o) => (
           <li class="card"><h3>{o.title}</h3><p>{o.text}</p></li>
         ))}
@@ -321,7 +321,7 @@ import {
   .criteria__bar { display: block; height: .55rem; width: var(--w); border-radius: 999px; background: var(--sky); margin: .5rem 0; }
   .criteria li:first-child .criteria__bar { background: var(--lime); }
   .criteria p { margin: 0; color: var(--muted); }
-  .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .matrix { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 1fr; gap: .6rem; }
   .matrix__cell { display: grid; gap: .3rem; align-content: start; min-height: 8.5rem; padding: 1.1rem; border-radius: var(--radius); border: 1px solid var(--line); background: #fff; }
   .matrix__cell strong { font-family: var(--font-display); font-size: 1.1rem; }
   .matrix__cell span { color: var(--muted); font-size: .95rem; }
@@ -330,6 +330,7 @@ import {
   .matrix__cell--sky { background: #e3f1ff; border-color: #bfdfff; }
   .matrix__cell--coral { background: #fff1ee; border-color: #ffd0c7; }
   .matrix__axes { margin-top: .75rem; }
+  .operation { list-style: none; padding: 0; }
   .rules { list-style: none; padding: 0; margin-bottom: 0; }
   .rules + .stage__note, .signals + .stage__note { margin-top: 2.25rem; }
   .rules__num { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--lime); margin-bottom: .5rem; }

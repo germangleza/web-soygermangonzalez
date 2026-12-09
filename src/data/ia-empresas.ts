@@ -55,8 +55,8 @@ export const IA_QUADRANTS = [
 ];
 
 export const IA_RULES = [
-  { title: 'El riesgo se decide aparte.', text: 'Que algo sea rentable no significa que deba operar solo. Lo que habla con tus clientes o mueve dinero lleva aprobación de una persona.' },
-  { title: 'Números honestos.', text: 'Cada cifra dice si está medida o estimada, y se calcula en el escenario conservador. Horas liberadas no son dinero ahorrado; te lo digo así.' },
+  { title: 'El riesgo se decide aparte.', text: 'Que algo sea rentable no significa que deba operar solo. Hay tareas que llevan aprobación de una persona.' },
+  { title: 'Números honestos.', text: 'Cada cifra dice si está medida o estimada, y se calcula en el escenario conservador.' },
   { title: 'A veces la respuesta no es IA.', text: 'Si una automatización simple o cambiar el proceso resuelve mejor, eso es lo que te propongo.' },
 ];
 
