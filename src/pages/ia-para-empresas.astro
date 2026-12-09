@@ -3,6 +3,8 @@
  * Landing «Consultoría e implementación de IA» por etapas: Diagnóstico → Oportunidades → Implementación → Operación.
  * Copy en src/data/ia-empresas.ts (fuente: docs/copy-ia-para-empresas.md). Desde el diagnóstico en adelante: powered by Life Agent AI.
  */
+import { Image } from 'astro:assets';
+import heroImg from '../assets/photos/hero-escalera.png';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/ui/SectionHeading.astro';
 import CTABanner from '../components/ui/CTABanner.astro';
@@ -25,6 +27,9 @@ import {
 
   <!-- Hero -->
   <section class="ia-hero dark" aria-labelledby="ia-title">
+    <div class="ia-hero__media" aria-hidden="true">
+      <Image src={heroImg} alt="" widths={[640, 960, 1280]} sizes="(min-width: 1024px) 70vw, 100vw" loading="eager" fetchpriority="high" quality={70} />
+    </div>
     <div class="container ia-hero__inner">
       <span class="eyebrow eyebrow--lime">Consultoría e implementación de IA</span>
       <h1 id="ia-title">Primero entendemos tu negocio. Después construimos la IA que <span class="text-sky">sí vale la pena.</span></h1>
@@ -42,7 +47,6 @@ import {
         <p class="powered">Diagnóstico, implementación y operación <a href={LIFE_AGENT.url} target="_blank" rel="noopener">powered by <strong>{LIFE_AGENT.name}</strong><span class="sr-only"> (abre en otra pestaña)</span></a></p>
       </nav>
     </div>
-    <div class="ia-hero__rings" aria-hidden="true"></div>
   </section>
 
   <!-- Problema -->
@@ -268,18 +272,19 @@ import {
 </BaseLayout>
 
 <style>
-  .ia-hero { position: relative; overflow: hidden; background: var(--navy); padding: clamp(3.75rem, 2.5rem + 5vw, 6.5rem) 0 clamp(2.5rem, 2rem + 2vw, 3.5rem); }
+  .ia-hero { position: relative; overflow: hidden; isolation: isolate; background: var(--navy); padding: clamp(3.75rem, 2.5rem + 5vw, 6.5rem) 0 clamp(2.5rem, 2rem + 2vw, 3.5rem); }
   .ia-hero__inner { position: relative; z-index: 1; }
   .ia-hero h1 { font-size: var(--fs-h1-page); max-width: 21ch; }
   .ia-hero__lead { font-size: var(--fs-lead); color: var(--muted-on-dark) !important; max-width: 44rem; margin-top: 1.5rem; }
-  .ia-hero__rings {
-    position: absolute; width: 560px; aspect-ratio: 1; right: -180px; top: 38%; translate: 0 -50%;
-    border: 1px solid #2f5170; border-radius: 50%; opacity: .55; pointer-events: none;
-    box-shadow: 0 0 0 80px transparent, 0 0 0 81px #284963, 0 0 0 160px transparent, 0 0 0 161px #22415a;
+  .ia-hero__media { position: absolute; inset: 0 0 0 auto; width: 72%; z-index: -2; }
+  .ia-hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
+  .ia-hero::before {
+    content: ''; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(90deg, var(--navy) 0%, var(--navy) 30%, rgba(7,25,43,.85) 48%, rgba(7,25,43,.2) 100%);
   }
   .ia-stages { margin-top: clamp(2.5rem, 2rem + 2vw, 3.5rem); }
   .ia-stages ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
-  .ia-stages li a { display: grid; gap: .2rem; height: 100%; padding: 1rem 1.15rem; border: 1px solid var(--line-dark); border-radius: var(--radius); background: rgba(255,255,255,.04); color: #fff; text-decoration: none; transition: border-color .18s ease, background .18s ease; }
+  .ia-stages li a { display: grid; gap: .2rem; height: 100%; padding: 1rem 1.15rem; border: 1px solid var(--line-dark); border-radius: var(--radius); background: rgba(7,25,43,.72); backdrop-filter: blur(6px); color: #fff; text-decoration: none; transition: border-color .18s ease, background .18s ease; }
   .ia-stages li a:hover { border-color: var(--sky); background: rgba(131,197,255,.08); }
   .ia-stages__num { font-family: var(--font-display); font-weight: 800; color: var(--lime); font-size: .95rem; }
   .ia-stages strong { font-family: var(--font-display); font-size: 1.15rem; }
@@ -374,11 +379,14 @@ import {
   .faq details p { margin: .75rem 0 0; color: var(--muted); max-width: 46rem; }
 
   @media (max-width: 1023px) {
+    .ia-hero__media { width: 100%; }
+    .ia-hero::before { background: linear-gradient(90deg, rgba(7,25,43,.97) 0%, rgba(7,25,43,.75) 100%); }
     .ia-stages ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .opp { grid-template-columns: minmax(0, 1fr); }
   }
   @media (max-width: 679px) {
-    .ia-hero__rings { display: none; }
+    .ia-hero__media img { object-position: 62% center; }
+    .ia-hero::before { background: linear-gradient(180deg, rgba(7,25,43,.7) 0%, rgba(7,25,43,.9) 75%); }
     .build__row { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
     .build__row--head { display: none; }
     .summary li { grid-template-columns: 2.5rem minmax(0, 1fr); }
