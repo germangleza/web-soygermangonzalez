@@ -1,0 +1,386 @@
+---
+/**
+ * Landing «Consultoría e implementación de IA» por etapas: Diagnóstico → Oportunidades → Implementación → Operación.
+ * Copy en src/data/ia-empresas.ts (fuente: docs/copy-ia-para-empresas.md). Desde el diagnóstico en adelante: powered by Life Agent AI.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/ui/SectionHeading.astro';
+import CTABanner from '../components/ui/CTABanner.astro';
+import BookCallButton from '../components/ui/BookCallButton.astro';
+import FAQSchema from '../components/schema/FAQSchema.astro';
+import BreadcrumbSchema from '../components/schema/BreadcrumbSchema.astro';
+import { whatsappUrl } from '../config/site.config';
+import { CALL_PATH } from '../data/llamada';
+import {
+  LIFE_AGENT, IA_STAGES_NAV, IA_PROBLEMS, IA_AUDIT_STEPS, IA_SIGNALS, IA_CRITERIA, IA_QUADRANTS, IA_RULES,
+  IA_BUILD_OPTIONS, IA_OPERATION, IA_DELIVERABLES, IA_FOR, IA_NOT_FOR, IA_FAQS,
+} from '../data/ia-empresas';
+---
+<BaseLayout
+  fullTitle="Consultoría e implementación de IA para empresas | Germán González"
+  description="Diagnóstico de tu operación, oportunidades de IA priorizadas por lo que valen e implementación con piloto medible. Para negocios en México."
+>
+  <FAQSchema faqs={IA_FAQS} />
+  <BreadcrumbSchema items={[{ name: 'Consultoría e implementación de IA', url: '/ia-para-empresas' }]} />
+
+  <!-- Hero -->
+  <section class="ia-hero dark" aria-labelledby="ia-title">
+    <div class="container ia-hero__inner">
+      <span class="eyebrow eyebrow--lime">Consultoría e implementación de IA</span>
+      <h1 id="ia-title">Primero entendemos tu negocio. Después construimos la IA que <span class="text-lime">sí vale la pena.</span></h1>
+      <p class="ia-hero__lead">Diagnóstico de tu operación, oportunidades priorizadas por lo que valen e implementación con un piloto medible. Un responsable de principio a fin.</p>
+      <div class="actions">
+        <BookCallButton variant="btn--lime" />
+        <a class="btn btn--outline" href="#diagnostico">Ver cómo trabajo <span class="btn__icon" aria-hidden="true">↓</span></a>
+      </div>
+      <nav class="ia-stages" aria-label="Etapas">
+        <ol role="list">
+          {IA_STAGES_NAV.map((s) => (
+            <li><a href={s.href}><span class="ia-stages__num">{s.num}</span><strong>{s.title}</strong><span class="ia-stages__time">{s.time}</span></a></li>
+          ))}
+        </ol>
+        <p class="powered">Diagnóstico, implementación y operación <a href={LIFE_AGENT.url} target="_blank" rel="noopener">powered by <strong>{LIFE_AGENT.name}</strong><span class="sr-only"> (abre en otra pestaña)</span></a></p>
+      </nav>
+    </div>
+    <div class="ia-hero__rings" aria-hidden="true"></div>
+  </section>
+
+  <!-- Problema -->
+  <section class="section" aria-labelledby="problema-title">
+    <div class="container split problem">
+      <SectionHeading id="problema-title" eyebrow="Por qué la mayoría de los proyectos de IA no funcionan" title="Construir un agente ya es fácil. Saber cuál vale la pena, no.">
+        <p class="lead">Hoy cualquiera puede contratar un chatbot o conectar ChatGPT a su negocio. El error más caro es construir algo que tu negocio no necesitaba.</p>
+      </SectionHeading>
+      <div class="card">
+        <span class="card__kicker">Lo que vemos seguido</span>
+        <ul class="x-list" role="list">{IA_PROBLEMS.map((p) => <li>{p}</li>)}</ul>
+        <p class="problem__close"><strong>Por eso trabajo en etapas:</strong> diagnóstico, oportunidades, implementación y operación.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Etapa 01 · Diagnóstico -->
+  <section class="section section--alt stage" id="diagnostico" aria-labelledby="diagnostico-title">
+    <div class="container">
+      <div class="stage__meta"><span class="stage__tag">Etapa 01 · 4 semanas</span><span class="stage__powered">Powered by {LIFE_AGENT.name}</span></div>
+      <SectionHeading id="diagnostico-title" title="Diagnóstico: cómo funciona de verdad tu negocio.">
+        <p class="lead">No te pregunto «¿dónde te ayudaría la IA?». Te pregunto dónde ganas y dónde pierdes dinero, qué le quita más tiempo a tu equipo, dónde se te van los clientes y qué depende de una sola persona.</p>
+      </SectionHeading>
+      <ol class="grid grid-3 audit" role="list">
+        {IA_AUDIT_STEPS.map((s, i) => (
+          <li class="card">
+            <span class="audit__num">{i + 1}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <h3 class="signals__title">Las 7 señales que busco</h3>
+      <ul class="grid grid-4 signals" role="list">
+        {IA_SIGNALS.map((s, i) => (
+          <li class="card">
+            <span class="card__kicker">{String(i + 1).padStart(2, '0')}</span>
+            <strong>{s.title}</strong>
+            <p>{s.text}</p>
+          </li>
+        ))}
+        <li class="card card--dark signals__cta">
+          <strong>¿Te identificas con dos o más?</strong>
+          <p>Hay por dónde empezar.</p>
+          <a class="link-arrow" href={CALL_PATH}>Revisemos tu caso <span aria-hidden="true">↗︎</span></a>
+        </li>
+      </ul>
+      <p class="stage__note">Medimos con datos de tus sistemas, no con percepciones. Y buscamos primero las ventas que se escapan, antes que los ahorros chicos.</p>
+      <p class="stage__get"><span>Te llevas</span> Diagnóstico de tu operación: dónde se pierden tiempo, dinero y ventas, y por qué.</p>
+    </div>
+  </section>
+
+  <!-- Etapa 02 · Oportunidades -->
+  <section class="section stage" id="oportunidades" aria-labelledby="oportunidades-title">
+    <div class="container">
+      <div class="stage__meta"><span class="stage__tag">Etapa 02 · Dentro del diagnóstico</span><span class="stage__powered">Powered by {LIFE_AGENT.name}</span></div>
+      <SectionHeading id="oportunidades-title" title="Oportunidades: qué conviene construir, cuánto vale y en qué orden.">
+        <p class="lead">Cada problema del diagnóstico se vuelve una oportunidad con su valor estimado. Todas se califican con los mismos criterios, para que las prioridades no cambien cada vez que sale una herramienta nueva.</p>
+      </SectionHeading>
+      <div class="opp">
+        <div>
+          <h3>Los cuatro criterios</h3>
+          <ul class="criteria" role="list">
+            {IA_CRITERIA.map((c) => (
+              <li>
+                <div class="criteria__head"><strong>{c.title}</strong>{c.note && <span class="criteria__note">{c.note}</span>}</div>
+                <span class="criteria__bar" style={`--w:${c.weight * 2.5}%`} aria-hidden="true"></span>
+                <p>{c.text}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3>El mapa</h3>
+          <div class="matrix" role="list">
+            {IA_QUADRANTS.map((q) => (
+              <div role="listitem" class:list={['matrix__cell', `matrix__cell--${q.tone}`]}>
+                <strong>{q.title}</strong>
+                <span>{q.text}</span>
+              </div>
+            ))}
+          </div>
+          <p class="matrix__axes small">Arriba, impacto alto. A la izquierda, más fácil.</p>
+        </div>
+      </div>
+      <h3 class="rules__title">Tres reglas que no cambio</h3>
+      <ol class="grid grid-3 rules" role="list">
+        {IA_RULES.map((r, i) => (
+          <li class="card card--dark">
+            <span class="rules__num">{i + 1}</span>
+            <h4>{r.title}</h4>
+            <p>{r.text}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="stage__note"><strong>El orden importa.</strong> Hay soluciones que abaratan las siguientes. Por eso el plan va por fases: primero las bases y las victorias rápidas, después lo que necesita más integración.</p>
+      <p class="stage__get"><span>Te llevas</span> Mapa de oportunidades con su valor, su riesgo y su orden, más un plan por fases.</p>
+    </div>
+  </section>
+
+  <!-- Etapa 03 · Implementación -->
+  <section class="section section--dark dark stage" id="implementacion" aria-labelledby="implementacion-title">
+    <div class="container">
+      <div class="stage__meta"><span class="stage__tag stage__tag--lime">Etapa 03 · Desde 2 semanas</span><span class="stage__powered">Powered by {LIFE_AGENT.name}</span></div>
+      <SectionHeading id="implementacion-title" title="Implementación: la solución más simple que resuelve el problema.">
+        <p class="lead">Con la prioridad clara, decidimos qué construir. La meta no es la tecnología más impresionante: es la más simple y confiable que tu equipo va a usar.</p>
+      </SectionHeading>
+      <div class="build" role="table" aria-label="Qué construimos según la tarea">
+        <div class="build__row build__row--head" role="row">
+          <span role="columnheader">Si la tarea…</span><span role="columnheader">Lo que conviene</span><span role="columnheader">Ejemplo</span>
+        </div>
+        {IA_BUILD_OPTIONS.map((b) => (
+          <div class="build__row" role="row">
+            <span role="cell">{b.when}</span>
+            <strong role="cell">{b.what}</strong>
+            <span role="cell" class="build__ex">{b.example}</span>
+          </div>
+        ))}
+      </div>
+      <div class="grid grid-3 impl">
+        <article class="card card--on-dark">
+          <h3>El conocimiento de tu negocio, en un solo lugar</h3>
+          <p>Antes de que un agente hable por ti, documentamos lo que tu negocio ya sabe: procesos, precios, respuestas aprobadas y políticas. Todas las soluciones lo leen de ahí: una regla se cambia una vez, no en cinco agentes.</p>
+        </article>
+        <article class="card card--on-dark">
+          <h3>Piloto antes de escalar</h3>
+          <p>Cada solución se prueba primero con casos reales, con criterios de éxito acordados antes de empezar y contando el tiempo que tu equipo pasa corrigiendo. Si funciona, se escala; si no, se ajusta o se detiene.</p>
+        </article>
+        <article class="card card--on-dark">
+          <h3>Quién construye</h3>
+          <p>Yo dirijo y soy tu único interlocutor. La construcción es powered by <a href={LIFE_AGENT.url} target="_blank" rel="noopener">{LIFE_AGENT.name}<span class="sr-only"> (abre en otra pestaña)</span></a>: agentes de IA, automatizaciones e integraciones con tu CRM y tus sistemas.</p>
+        </article>
+      </div>
+      <p class="stage__get stage__get--dark"><span>Te llevas</span> La primera solución funcionando y probada, y la base de conocimiento de tu negocio.</p>
+    </div>
+  </section>
+
+  <!-- Etapa 04 · Operación -->
+  <section class="section stage" id="operacion" aria-labelledby="operacion-title">
+    <div class="container">
+      <div class="stage__meta"><span class="stage__tag">Etapa 04 · Cada mes</span><span class="stage__powered">Powered by {LIFE_AGENT.name}</span></div>
+      <SectionHeading id="operacion-title" title="Operación: medir, mejorar y seguir con la siguiente.">
+        <p class="lead">Una proyección no vale nada hasta que se prueba. Cada mes comparamos lo que pasó contra cómo estaba antes y contra lo que se proyectó.</p>
+      </SectionHeading>
+      <ul class="grid grid-3" role="list">
+        {IA_OPERATION.map((o) => (
+          <li class="card"><h3>{o.title}</h3><p>{o.text}</p></li>
+        ))}
+      </ul>
+      <p class="stage__get"><span>Te llevas</span> Reporte mensual de resultados y la siguiente prioridad lista para construir.</p>
+    </div>
+  </section>
+
+  <!-- Resumen de etapas -->
+  <section class="section section--dark dark" aria-labelledby="resumen-title">
+    <div class="container">
+      <SectionHeading id="resumen-title" eyebrow="Lo que recibes" title="Cuatro etapas, cuatro entregables claros." />
+      <ol class="summary" role="list">
+        {IA_DELIVERABLES.map((d) => (
+          <li>
+            <span class="summary__num">{d.num}</span>
+            <div class="summary__stage"><strong>{d.stage}</strong><span>{d.time}</span></div>
+            <p>{d.deliverable}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="summary__note">No todos los proyectos empiezan en la etapa 01. Si ya sabes qué necesitas, lo revisamos en la llamada y arrancamos donde tenga sentido.</p>
+      <p class="powered powered--block">Diagnóstico, implementación y operación <a href={LIFE_AGENT.url} target="_blank" rel="noopener">powered by <strong>{LIFE_AGENT.name}</strong><span class="sr-only"> (abre en otra pestaña)</span></a></p>
+    </div>
+  </section>
+
+  <!-- Cómo empezamos -->
+  <section class="section" aria-labelledby="empezar-title">
+    <div class="container">
+      <SectionHeading id="empezar-title" eyebrow="Cómo empezamos" title="Empieza con una llamada sin costo.">
+        <p class="lead">Me cuentas tu negocio y dónde estás atorado. Sales con 2 o 3 prioridades claras, trabajemos juntos o no. Si hay fit, te propongo por qué etapa empezar.</p>
+      </SectionHeading>
+      <div class="grid grid-2 fit">
+        <article class="card fit__yes">
+          <span class="card__kicker">Sí es para ti si…</span>
+          <ul class="fit__list" role="list">{IA_FOR.map((t) => <li>{t}</li>)}</ul>
+        </article>
+        <article class="card card--dark fit__no">
+          <span class="card__kicker">No es para ti si…</span>
+          <ul class="fit__list" role="list">{IA_NOT_FOR.map((t) => <li>{t}</li>)}</ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Propiedad -->
+  <section class="section section--alt" aria-labelledby="propiedad-title">
+    <div class="container own">
+      <span class="eyebrow">Sin amarres</span>
+      <h2 id="propiedad-title">Lo que construimos se queda en tu negocio.</h2>
+      <p class="lead">Tus procesos, tus reglas y tus datos quedan documentados y son tuyos. Si mañana cambias de herramienta, de proveedor o contratas a alguien interno, no empiezas de cero. Si sigues trabajando conmigo, que sea porque te sigo dando resultados, no porque dependes de mí.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" aria-labelledby="faq-title">
+    <div class="container faq-wrap">
+      <SectionHeading id="faq-title" eyebrow="Preguntas frecuentes" title="Lo que normalmente me preguntan." />
+      <div class="faq">
+        {IA_FAQS.map((f) => (
+          <details>
+            <summary>{f.question}</summary>
+            <p>{f.answer}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="section section--tight" aria-label="Siguiente paso">
+    <div class="container">
+      <CTABanner lime eyebrow="Sesión de oportunidades" title="Antes de contratar IA, revisemos dónde te conviene usarla." ctaLabel="Agenda tu Sesión de oportunidades" ctaHref={CALL_PATH} secondary={{ label: 'Prefiero escribirte', href: whatsappUrl() || '/contacto' }}>
+        <p>En una llamada sin costo vemos tu negocio y te digo qué construiría primero, trabajemos juntos o no.</p>
+      </CTABanner>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ia-hero { position: relative; overflow: hidden; background: var(--navy); padding: clamp(3.75rem, 2.5rem + 5vw, 6.5rem) 0 clamp(2.5rem, 2rem + 2vw, 3.5rem); }
+  .ia-hero__inner { position: relative; z-index: 1; }
+  .ia-hero h1 { font-size: var(--fs-h1-page); max-width: 21ch; }
+  .ia-hero__lead { font-size: var(--fs-lead); color: var(--muted-on-dark) !important; max-width: 44rem; margin-top: 1.5rem; }
+  .ia-hero__rings {
+    position: absolute; width: 560px; aspect-ratio: 1; right: -180px; top: 38%; translate: 0 -50%;
+    border: 1px solid #2f5170; border-radius: 50%; opacity: .55; pointer-events: none;
+    box-shadow: 0 0 0 80px transparent, 0 0 0 81px #284963, 0 0 0 160px transparent, 0 0 0 161px #22415a;
+  }
+  .ia-stages { margin-top: clamp(2.5rem, 2rem + 2vw, 3.5rem); }
+  .ia-stages ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+  .ia-stages li a { display: grid; gap: .2rem; height: 100%; padding: 1rem 1.15rem; border: 1px solid var(--line-dark); border-radius: var(--radius); background: rgba(255,255,255,.04); color: #fff; text-decoration: none; transition: border-color .18s ease, background .18s ease; }
+  .ia-stages li a:hover { border-color: var(--sky); background: rgba(131,197,255,.08); }
+  .ia-stages__num { font-family: var(--font-display); font-weight: 800; color: var(--lime); font-size: .95rem; }
+  .ia-stages strong { font-family: var(--font-display); font-size: 1.15rem; }
+  .ia-stages__time { font-size: .85rem; color: var(--muted-on-dark); }
+  .powered { margin: 1rem 0 0; font-size: .9rem; color: var(--muted-on-dark) !important; }
+  .powered a { color: var(--sky); text-decoration: none; white-space: nowrap; }
+  .powered a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .powered strong { color: #fff; }
+  .powered--block { margin-top: 2rem; }
+
+  .problem { align-items: start; }
+  .x-list { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .85rem; }
+  .x-list li { position: relative; padding-left: 1.75rem; color: var(--muted); line-height: 1.5; }
+  .x-list li::before { content: '✕'; position: absolute; left: 0; color: var(--coral); font-weight: 800; }
+  .problem__close { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+
+  .stage__meta { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-bottom: 1rem; }
+  .stage__tag { font-family: var(--font-display); font-weight: 800; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-text); }
+  .stage__tag--lime { color: var(--lime); }
+  .stage__powered { font-size: .78rem; font-weight: 700; padding: .3rem .7rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  .dark .stage__powered { border-color: var(--line-dark); color: var(--muted-on-dark); }
+  .stage__note { max-width: 52rem; margin-top: 2rem; color: var(--muted); }
+  .stage__get { display: flex; flex-wrap: wrap; gap: .75rem; align-items: baseline; margin-top: 1.5rem; padding: 1rem 1.25rem; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); font-weight: 600; max-width: 56rem; }
+  .stage__get span { font-family: var(--font-display); font-weight: 800; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--navy); background: var(--lime); padding: .2rem .6rem; border-radius: 999px; }
+  .stage__get--dark { background: rgba(255,255,255,.05); border-color: var(--line-dark); color: #fff; }
+
+  .audit { list-style: none; padding: 0; }
+  .audit__num { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--sky); color: var(--navy); font-family: var(--font-display); font-weight: 800; margin-bottom: .9rem; }
+  .signals__title, .rules__title { margin-top: clamp(2.5rem, 2rem + 2vw, 3.5rem); }
+  .signals { list-style: none; padding: 0; }
+  .signals strong { display: block; font-family: var(--font-display); font-size: 1.05rem; margin-bottom: .35rem; }
+  .signals p { margin: 0; }
+  .signals__cta .link-arrow { margin-top: .75rem; color: var(--lime); }
+
+  .opp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 1rem + 3vw, 4rem); align-items: start; }
+  .criteria { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.25rem; }
+  .criteria__head { display: flex; gap: .6rem; align-items: baseline; flex-wrap: wrap; }
+  .criteria__note { font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--navy); background: var(--lime); padding: .15rem .5rem; border-radius: 999px; }
+  .criteria__bar { display: block; height: .55rem; width: var(--w); border-radius: 999px; background: var(--sky); margin: .5rem 0; }
+  .criteria li:first-child .criteria__bar { background: var(--lime); }
+  .criteria p { margin: 0; color: var(--muted); }
+  .matrix { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+  .matrix__cell { display: grid; gap: .3rem; align-content: start; min-height: 8.5rem; padding: 1.1rem; border-radius: var(--radius); border: 1px solid var(--line); background: #fff; }
+  .matrix__cell strong { font-family: var(--font-display); font-size: 1.1rem; }
+  .matrix__cell span { color: var(--muted); font-size: .95rem; }
+  .matrix__cell--lime { background: var(--lime); border-color: var(--lime); }
+  .matrix__cell--lime span { color: var(--ink); }
+  .matrix__cell--sky { background: #e3f1ff; border-color: #bfdfff; }
+  .matrix__cell--coral { background: #fff1ee; border-color: #ffd0c7; }
+  .matrix__axes { margin-top: .75rem; }
+  .rules { list-style: none; padding: 0; margin-bottom: 0; }
+  .rules + .stage__note, .signals + .stage__note { margin-top: 2.25rem; }
+  .rules__num { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--lime); margin-bottom: .5rem; }
+  .rules h4 { font-size: 1.2rem; margin-bottom: .5rem; color: #fff; }
+
+  .build { border: 1px solid var(--line-dark); border-radius: var(--radius-lg); overflow: hidden; }
+  .build__row { display: grid; grid-template-columns: 1.2fr 1fr 1.2fr; gap: 1rem; padding: 1.1rem 1.4rem; border-top: 1px solid var(--line-dark); align-items: center; }
+  .build__row:first-child { border-top: 0; }
+  .build__row--head { background: rgba(255,255,255,.05); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--sky); }
+  .build__row span { color: var(--muted-on-dark); }
+  .build__row strong { color: var(--lime); font-family: var(--font-display); font-size: 1.05rem; }
+  .build__ex { font-style: italic; }
+  .impl { margin-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); margin-bottom: 2.5rem; }
+  .impl a { color: var(--sky); }
+
+  .summary { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line-dark); }
+  .summary li { display: grid; grid-template-columns: 3.5rem minmax(0, 14rem) minmax(0, 1fr); gap: 1.5rem; align-items: center; padding: 1.4rem 0; border-bottom: 1px solid var(--line-dark); }
+  .summary__num { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; color: var(--lime); }
+  .summary__stage { display: grid; gap: .15rem; }
+  .summary__stage strong { font-family: var(--font-display); font-size: 1.25rem; color: #fff; }
+  .summary__stage span { color: var(--sky); font-size: .9rem; font-weight: 700; }
+  .summary li p { margin: 0; }
+  .summary__note { margin-top: 1.5rem; max-width: 52rem; }
+
+  .fit__list { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; gap: .85rem; }
+  .fit__list li { position: relative; padding-left: 1.75rem; line-height: 1.5; }
+  .fit__yes .fit__list li { color: var(--muted); }
+  .fit__yes .fit__list li::before { content: '✓'; position: absolute; left: 0; color: var(--accent-text); font-weight: 800; }
+  .fit__no .fit__list li { color: var(--muted-on-dark); }
+  .fit__no .fit__list li::before { content: '✕'; position: absolute; left: 0; color: var(--coral); font-weight: 800; }
+
+  .own { max-width: 56rem; }
+
+  .faq-wrap { max-width: 56rem; }
+  .faq { border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); padding: 1.15rem 0; }
+  .faq summary { cursor: pointer; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; color: var(--sky); font-size: 1.4rem; line-height: 1; transition: transform .2s; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { margin: .75rem 0 0; color: var(--muted); max-width: 46rem; }
+
+  @media (max-width: 1023px) {
+    .ia-stages ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .opp { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 679px) {
+    .ia-hero__rings { display: none; }
+    .build__row { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
+    .build__row--head { display: none; }
+    .summary li { grid-template-columns: 2.5rem minmax(0, 1fr); }
+    .summary li p { grid-column: 2; }
+  }
+</style>

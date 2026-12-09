@@ -1,32 +1,32 @@
 # Copy · Consultoría e implementación de IA (borrador v2 para aprobar)
 
-> Estado: **borrador v2** (2026-12-09). Nada de esto está publicado. Reemplaza la v1 del 2026-12-06.
+> Estado: **v3, construida** en `src/pages/ia-para-empresas.astro` (copy en `src/data/ia-empresas.ts`, que manda si difieren). 2026-12-09: «capítulos» → «etapas»; diagnóstico de 4 semanas; implementación desde 2 semanas; diagnóstico, implementación y operación *powered by Life Agent AI*.
 > Ruta propuesta: `/ia-para-empresas`. Alternativa: `/consultoria-ia`.
-> Base: el framework de consultoría de Germán (`german-consultoria-ia`) y los capítulos de *The AI Operator Blueprint* (J. Vayron) que lo alimentan.
+> Base: el framework de consultoría de Germán (`german-consultoria-ia`) y los etapas de *The AI Operator Blueprint* (J. Vayron) que lo alimentan.
 > Reglas del playbook: tuteo, frases cortas, primero el resultado del cliente, sin promesas garantizadas, sin cifras ni casos inventados.
 > Lo marcado **[PENDIENTE]** necesita tu confirmación o un permiso antes de publicarse.
 
 Contenido:
 
-1. Cómo se alinea la landing con los capítulos (nota interna, no se publica)
+1. Cómo se alinea la landing con los etapas (nota interna, no se publica)
 2. La landing completa, sección por sección
 3. Cambios en la home (paso *Diseñar* y tu tarjeta)
 4. Notas para construirla
 
 ---
 
-## 1. Alineación con los capítulos (interno)
+## 1. Alineación con los etapas (interno)
 
-La landing cuenta el método en el mismo orden que la serie y que el framework. Cada capítulo de la página responde una pregunta del cliente.
+La landing cuenta el método en el mismo orden que la serie y que el framework. Cada etapa de la página responde una pregunta del cliente.
 
-| Capítulo en la landing | Pregunta del cliente | De dónde sale | En el framework |
+| Etapa en la landing | Pregunta del cliente | De dónde sale | En el framework |
 | --- | --- | --- | --- |
 | **01 · Diagnóstico** | ¿Cómo funciona de verdad mi negocio y dónde pierde? | Ep. 02 *The AI Opportunity Matrix* §01–05 (auditar desde el negocio, departamentos → flujos → tareas, 7 señales, números, fugas de ingreso) | `01_Consultoria/03_Auditoria/` |
 | **02 · Oportunidades** | ¿Qué conviene construir, cuánto vale y en qué orden? | Ep. 02 §06–11 (matriz ponderada, riesgo aparte, economía conservadora, cuándo no usar IA, dependencias y hoja de ruta) | `04_Estrategia/Matriz_Oportunidades/`, `Hoja_de_Ruta.md` |
 | **03 · Implementación** | ¿Qué se construye y cómo, sin complicarlo? | Ep. 03 *The Automation Decision Framework* (anunciado: agente, skill, automatización, software a la medida o persona) · Introducción §3–5 (Segundo Cerebro, espacio de soluciones) · Ep. 02 §12 (piloto) | `02_Segundo_Cerebro/`, `03_Soluciones_IA/`, `06_Desempeno/Resultados_Piloto.md` |
 | **04 · Operación y mejora** | ¿Funcionó? ¿Qué sigue? | Introducción §7–8 y §11 (números, ecosistema conectado, propiedad) · Ep. 02 §12 (ROI real vs. proyectado) | `06_Desempeno/`, revisión mensual |
 
-> El Ep. 03 no ha salido. El capítulo 03 de la landing usa lo que ya está en el framework y el anuncio del episodio. Cuando salga, se transcribe en la biblioteca y se ajusta esta sección si cambia algo.
+> El Ep. 03 no ha salido. El etapa 03 de la landing usa lo que ya está en el framework y el anuncio del episodio. Cuando salga, se transcribe en la biblioteca y se ajusta esta sección si cambia algo.
 
 Equivalencia con el método público del sitio: **Detectar** = Sesión de oportunidades · **Diseñar** = Diagnóstico + Oportunidades · **Construir** = Implementación (piloto) · **Crecer** = Operación y mejora.
 
@@ -50,7 +50,7 @@ Equivalencia con el método público del sitio: **Detectar** = Sesión de oportu
 
 **Lead:** Diagnóstico de tu operación, oportunidades priorizadas por lo que valen e implementación con un piloto medible. Un responsable de principio a fin.
 
-**Fila de capítulos (debajo del lead, como índice que baja a cada sección):**
+**Fila de etapas (debajo del lead, como índice que baja a cada sección):**
 01 Diagnóstico → 02 Oportunidades → 03 Implementación → 04 Operación
 
 **Botones:**
@@ -77,9 +77,9 @@ Equivalencia con el método público del sitio: **Detectar** = Sesión de oportu
 
 ---
 
-### S3 · Capítulo 01 · Diagnóstico (id `diagnostico`)
+### S3 · Etapa 01 · Diagnóstico (id `diagnostico`)
 
-**Kicker:** Capítulo 01
+**Kicker:** Etapa 01
 
 **H2:** Diagnóstico: cómo funciona de verdad tu negocio.
 
@@ -105,9 +105,9 @@ Equivalencia con el método público del sitio: **Detectar** = Sesión de oportu
 
 ---
 
-### S4 · Capítulo 02 · Oportunidades (id `oportunidades`)
+### S4 · Etapa 02 · Oportunidades (id `oportunidades`)
 
-**Kicker:** Capítulo 02
+**Kicker:** Etapa 02
 
 **H2:** Oportunidades: qué conviene construir, cuánto vale y en qué orden.
 
@@ -137,9 +137,9 @@ Equivalencia con el método público del sitio: **Detectar** = Sesión de oportu
 
 ---
 
-### S5 · Capítulo 03 · Implementación (id `implementacion`)
+### S5 · Etapa 03 · Implementación (id `implementacion`)
 
-**Kicker:** Capítulo 03
+**Kicker:** Etapa 03
 
 **H2:** Implementación: la solución más simple que resuelve el problema.
 
@@ -167,9 +167,9 @@ Cada solución se prueba primero con casos reales, con criterios de éxito acord
 
 ---
 
-### S6 · Capítulo 04 · Operación y mejora (id `operacion`)
+### S6 · Etapa 04 · Operación y mejora (id `operacion`)
 
-**Kicker:** Capítulo 04
+**Kicker:** Etapa 04
 
 **H2:** Operación: medir, mejorar y seguir con la siguiente.
 
@@ -184,20 +184,20 @@ Cada solución se prueba primero con casos reales, con criterios de éxito acord
 
 ---
 
-### S7 · Resumen de entregables (franja oscura, una línea por capítulo)
+### S7 · Resumen de entregables (franja oscura, una línea por etapa)
 
 **Eyebrow:** Lo que recibes
 
-**H2:** Cuatro capítulos, cuatro entregables claros.
+**H2:** Cuatro etapas, cuatro entregables claros.
 
-| Capítulo | Entregable |
+| Etapa | Entregable |
 | --- | --- |
 | 01 Diagnóstico | Diagnóstico de tu operación |
 | 02 Oportunidades | Mapa de oportunidades y plan por fases |
 | 03 Implementación | Solución en operación + base de conocimiento de tu negocio |
 | 04 Operación | Reporte mensual y siguiente prioridad |
 
-**Nota bajo la tabla:** No todos los proyectos empiezan en el capítulo 01. Si ya sabes qué necesitas, lo revisamos en la llamada y arrancamos donde tenga sentido.
+**Nota bajo la tabla:** No todos los proyectos empiezan en el etapa 01. Si ya sabes qué necesitas, lo revisamos en la llamada y arrancamos donde tenga sentido.
 
 ---
 
@@ -207,7 +207,7 @@ Cada solución se prueba primero con casos reales, con criterios de éxito acord
 
 **H2:** Empieza con una llamada. Avanza por sprints.
 
-| Paso | Qué es | Capítulos |
+| Paso | Qué es | Etapas |
 | --- | --- | --- |
 | **Sesión de oportunidades** · sin costo | 20 minutos para conocer tu negocio. Sales con 2 o 3 prioridades | Adelanto del 01 |
 | **Sprint de diagnóstico** | Diagnóstico y mapa de oportunidades con plan por fases | 01 y 02 |
@@ -324,9 +324,9 @@ Hoy: **Plan y propuesta** · *Definimos estrategia y priorizamos acciones.*
 ## 4. Notas para construirla
 
 - Página `src/pages/ia-para-empresas.astro`; copy en `src/data/ia-empresas.ts`. Agregar `ia-para-empresas` a las rutas reservadas de `CLAUDE.md`.
-- Reutilizar `PageHero`, `SectionHeading`, `TeamBuilders` (o su versión corta), `CTABanner`, `FAQSchema`, `BookCallButton`. Componente nuevo: `ChapterSection` (kicker «Capítulo 0N», H2, lead, bloques y «Te llevas»), usado 4 veces.
-- La fila de capítulos del hero es navegación con anclas (`#diagnostico`, `#oportunidades`, `#implementacion`, `#operacion`).
+- Reutilizar `PageHero`, `SectionHeading`, `TeamBuilders` (o su versión corta), `CTABanner`, `FAQSchema`, `BookCallButton`. Componente nuevo: `ChapterSection` (kicker «Etapa 0N», H2, lead, bloques y «Te llevas»), usado 4 veces.
+- La fila de etapas del hero es navegación con anclas (`#diagnostico`, `#oportunidades`, `#implementacion`, `#operacion`).
 - Visual: la matriz 2×2 y las barras de los 4 criterios con los colores de marca (lima para lo principal, celeste para lo que acompaña).
 - Enlazarla desde la tarjeta de Germán, el paso *Diseñar*, el footer (columna Sitio) y la página de conferencias.
 - Pasar los [PENDIENTE] a `docs/REVISION.md` al construir.
-- Siguiente pieza: el checklist interactivo «¿Dónde te conviene usar IA?» con las 7 señales del capítulo 01, con la misma lógica de `/ventas-por-whatsapp`.
+- Siguiente pieza: el checklist interactivo «¿Dónde te conviene usar IA?» con las 7 señales del etapa 01, con la misma lógica de `/ventas-por-whatsapp`.

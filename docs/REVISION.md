@@ -67,3 +67,12 @@ Nada de esta lista se inventó en el sitio: donde falta información, el element
 
 - [x] **Formspree** conectado: `https://formspree.io/f/xvkkpjlp` (`formspreeEndpoint` en `src/config/site.config.ts`).
 - [ ] (Recomendado) En Formspree: activar notificación por correo y, si se quiere, la integración con Google Sheets o el CRM.
+
+## Consultoría e implementación de IA (`/ia-para-empresas`, diciembre 2026)
+
+- [x] Copy aprobado por Germán (etapas; diagnóstico de 4 semanas; implementación desde 2 semanas; powered by Life Agent AI desde el diagnóstico).
+- [ ] Precio del diagnóstico (¿etapa propia o dentro del primer sprint?). La página dice «se cobra por etapa» sin cifras.
+- [ ] Sección «Soluciones que ya operan» (agente de WhatsApp, reseñas, blog): **no se construyó**; requiere permiso de Jarmar y decidir si se muestra.
+- [ ] Keywords objetivo de la página (investigación SEO).
+- [ ] Checklist interactivo «¿Dónde te conviene usar IA?» con las 7 señales (siguiente pieza).
+
