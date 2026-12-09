@@ -17,6 +17,7 @@ import { HOME_TEAM } from '../../data/content';
             <a class="team__link" href={t.url} target="_blank" rel="noopener">{t.name} <span aria-hidden="true">↗︎</span><span class="sr-only"> (abre en otra pestaña)</span></a>
           ) : t.name}</h3>
           <ul class="team__items" role="list">{t.items.map((c) => <li>{c}</li>)}</ul>
+          {'link' in t && t.link && <div class="card__footer"><a class="link-arrow team__more" href={t.link.href}>{t.link.label} <span aria-hidden="true">↗︎</span></a></div>}
         </li>
       ))}
     </ul>
@@ -38,6 +39,7 @@ import { HOME_TEAM } from '../../data/content';
   .team__items li { position: relative; padding-left: 1.4rem; color: var(--muted); line-height: 1.45; }
   .team__items li::before { content: ''; position: absolute; left: 0; top: .6em; width: .45rem; height: .45rem; border-radius: 50%; background: var(--sky); }
   .team .card--dark .team__items li { color: var(--muted-on-dark); }
+  .team .card--dark .team__more { color: var(--lime); }
   .team__foot { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 1.25rem 2rem; align-items: center; justify-content: space-between; }
   .team__foot .actions { margin-top: 0; }
 </style>
