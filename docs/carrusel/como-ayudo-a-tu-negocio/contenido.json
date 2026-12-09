@@ -1,0 +1,129 @@
+{
+  "titulo": "Cómo ayudo a tu negocio",
+  "meta": {
+    "url": "soygermangonzalez.com",
+    "urlFinal": "soygermangonzalez.com/llamada",
+    "autor": "Germán González",
+    "usuario": "@germangleza"
+  },
+  "laminas": [
+    {
+      "layout": "foto",
+      "fondo": "foto-1.png",
+      "fondoPosicion": "center top",
+      "tamanoTitulo": 78,
+      "titulo": "Tu negocio ya vende,\n*pero puede crecer más.*",
+      "texto": "Un responsable,\n_un equipo detrás._",
+      "tamanoTexto": 46,
+      "subtituloArriba": true,
+      "etiquetas": [
+        {
+          "texto": "Estrategia",
+          "color": "azul"
+        },
+        {
+          "texto": "Marketing",
+          "color": "lima"
+        },
+        {
+          "texto": "Inteligencia artificial",
+          "color": "azul"
+        }
+      ]
+    },
+    {
+      "layout": "contenido",
+      "pill": "¿Te suena?",
+      "titulo": "¿Te identificas con *alguna?*",
+      "tamanoTitulo": 96,
+      "texto": "• Clientes **solo por recomendación.**\n• Anuncios **sin saber qué funciona.**\n• Consultas de WhatsApp **que se pierden.**\n• Horas en **tareas repetitivas.**",
+      "tamanoTexto": 44,
+      "cierre": "_Si te identificas con una,_\n**empezamos por ahí.**",
+      "tamanoCierre": 50,
+      "grande": true,
+      "vertical": true,
+      "espaciado": 64
+    },
+    {
+      "layout": "contenido",
+      "pill": "Qué construimos",
+      "titulo": "Qué construimos:\n*el crecimiento de tu negocio*",
+      "tamanoTitulo": 80,
+      "items": [
+        {
+          "icono": "🧭",
+          "etiqueta": "Estrategia y ventas · Germán",
+          "texto": "Diagnóstico, **seguimiento, pricing y alianzas**"
+        },
+        {
+          "icono": "📣",
+          "etiqueta": "Marketing y growth · Maguey Studio",
+          "texto": "Contenido, campañas, sitio web y **que Google y la IA te recomienden**"
+        },
+        {
+          "icono": "🤖",
+          "etiqueta": "IA y automatización · Life Agent AI",
+          "texto": "**Agentes en WhatsApp**, CRM y procesos automáticos"
+        }
+      ],
+      "grande": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Cómo trabajo",
+      "titulo": "Cuatro pasos, *en orden.*",
+      "tamanoTitulo": 100,
+      "pasos": [
+        "**Detectar:** Sesión de oportunidades sin costo.",
+        "**Diseñar:** diagnóstico y plan.",
+        "**Construir:** sprint de 2 a 4 semanas.",
+        "**Crecer:** cada mes priorizamos, ejecutamos y medimos."
+      ],
+      "grande": true,
+      "vertical": true
+    },
+    {
+      "layout": "contenido",
+      "pill": "Dónde más trabajo",
+      "titulo": "Negocios que *ya están en marcha.*",
+      "tamanoTitulo": 96,
+      "items": [
+        {
+          "icono": "🩺",
+          "etiqueta": "Salud",
+          "texto": "Clínicas, consultorios y **equipo médico**"
+        },
+        {
+          "icono": "💻",
+          "etiqueta": "Tecnología",
+          "texto": "Startups y **empresas de software**"
+        },
+        {
+          "icono": "🏭",
+          "etiqueta": "B2B y negocios familiares",
+          "texto": "Un **sistema comercial** que escale"
+        }
+      ],
+      "grande": true
+    },
+    {
+      "layout": "foto",
+      "fondo": "foto-2.png",
+      "fondoPosicion": "center top",
+      "tamanoTitulo": 76,
+      "titulo": "¿Qué es lo que *más te frena* hoy para crecer?",
+      "texto": "_Por ahí empezamos._",
+      "tamanoTexto": 46,
+      "subtituloArriba": true
+    },
+    {
+      "layout": "cta",
+      "pill": "Sin costo",
+      "previo": "¿Quieres ver *tu caso?*",
+      "antes": "Comenta",
+      "palabra": "CRECER",
+      "despues": "y agendamos tu *Sesión de oportunidades* sin costo 👇",
+      "tamanoPalabra": 190
+    }
+  ]
+}

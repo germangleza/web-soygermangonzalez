@@ -91,7 +91,7 @@ function slide(s, i, total, meta, fondoUrl) {
       inner = `<div class="body" style="margin-top:150px"><p class="display" style="font-size:${s.tamanoTitulo ?? 104}px">${md(s.titulo)}</p>${s.alerta ? `<div class="warn"><span class="ic emo">⚠️</span><span>${md(s.alerta)}</span></div>` : ''}</div>`;
       break;
     case 'cta':
-      inner = `<div class="body" style="margin-top:${s.previo ? 90 : 150}px">${s.previo ? `<p class="display previo">${md(s.previo)}</p>` : ''}<p class="display" style="font-size:96px">${md(s.antes ?? 'Comenta')}</p><div><span class="ads">${esc(s.palabra)}</span></div><p class="display" style="font-size:66px;line-height:1.12">${md(s.despues ?? '')}</p></div>`;
+      inner = `<div class="body" style="margin-top:${s.previo ? 90 : 150}px">${s.previo ? `<p class="display previo">${md(s.previo)}</p>` : ''}<p class="display" style="font-size:96px">${md(s.antes ?? 'Comenta')}</p><div><span class="ads"${s.tamanoPalabra ? ` style="font-size:${s.tamanoPalabra}px"` : ''}>${esc(s.palabra)}</span></div><p class="display" style="font-size:66px;line-height:1.12">${md(s.despues ?? '')}</p></div>`;
       break;
     case 'contenido':
       inner = `<div class="body${s.grande ? ' body--lg' : ''}${s.centrar ? ' body--centro' : ''}${s.vertical ? ' body--vertical' : ''}${s.espaciado ? ' body--espaciado' : ''}" style="margin-top:90px${s.espaciado ? `;--esp:${s.espaciado}px` : ''}">${body(s)}</div>`;
