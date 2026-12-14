@@ -90,6 +90,12 @@ export const SITE = {
   // Vacío = no se envían los datos, pero el botón abre el calendario igual.
   formspreeEndpoint: 'https://formspree.io/f/xvkkpjlp',
 
+  // === Verificación de buscadores (vacío = no se emite el meta tag) ===
+  verification: {
+    google: '', // content de <meta name="google-site-verification">
+    bing: '7BC48F9D0740327D02EED2218E21311A', // Bing Webmaster Tools (msvalidate.01)
+  },
+
   // === Analytics (vacío = no se carga nada) ===
   analytics: {
     plausibleDomain: '',
